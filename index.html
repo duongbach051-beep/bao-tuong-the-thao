@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo Tường: Thể Thao Việt Nam - Khát Vọng Vươn Xa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+
+        :root {
+            --primary-red: #da251d; 
+            --dark-blue: #003366;
+            --gold: #ffcc00;
+            --light-gray: #f4f4f4;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--light-gray);
+            color: #333;
+        }
+
+
+       
+        nav {
+            background: var(--dark-blue);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--gold); }
+
+        
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2.5rem;
+            border-left: 10px solid var(--primary-red);
+            padding-left: 15px;
+            margin-bottom: 30px;
+            color: var(--dark-blue);
+        }
+
+        
+        .sports-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+        }
+
+        .sport-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .sport-card:hover { transform: translateY(-10px); }
+
+        .sport-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .sport-info { padding: 20px; }
+
+        .sport-info h3 {
+            margin: 0 0 10px 0;
+            color: var(--primary-red);
+            font-size: 1.5rem;
+        }
+
+        
+        .hall-of-fame {
+            background: var(--dark-blue);
+            color: white;
+            padding: 40px 20px;
+            margin-top: 50px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .athlete-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .athlete-item img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid var(--gold);
+            margin-bottom: 10px;
+        }
+
+       
+    </style>
+</head>
+<body>
+
+    <header style="
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&q=80&w=1500'); 
+    background-size: cover; 
+    background-position: center; 
+    height: 350px; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    color: white; 
+    text-align: center; 
+    width: 100%; 
+    border-bottom: 8px solid #da251d;
+    box-sizing: border-box;
+">
+    <h1 style="
+        font-family: 'Oswald', sans-serif; 
+        font-size: 4.5rem; 
+        margin: 0; 
+        text-transform: uppercase; 
+        letter-spacing: 5px; 
+        text-shadow: 3px 3px 10px rgba(0,0,0,0.8);
+    ">
+        Vang Danh Thể Thao Việt
+    </h1>
+
+    <div style="
+        background-color: #da251d; 
+        padding: 8px 30px; 
+        margin-top: 15px; 
+        font-size: 1.5rem; 
+        font-weight: bold; 
+        box-shadow: 5px 5px 0px #ffcc00;
+    ">
+        Dự án báo tường điện tử - Lớp 12A1
+    </div>
+</header>
+
+    <nav>
+        <a href="#bongda">Bóng Đá</a>
+        <a href="#dienkinh">Điền Kinh</a>
+        <a href="#boiloi">Bơi Lội</a>
+        <a href="#vinhdanh">Vinh Danh</a>
+    </nav>
+
+
+    <div class="container">
+
+        
+        <section id="bongda">
+            <h2 class="section-title">Bóng Đá: Môn Thể Thao Vua</h2>
+            <div style="
+    display: flex; 
+    flex-wrap: wrap; 
+    max-width: 1250px; 
+    margin: 30px auto; 
+    gap: 25px; 
+    padding: 0 15px;
+    align-items: flex-start;
+">
+    
+    <aside style="flex: 1; min-width: 280px;">
+        <div style="background: #da251d; color: white; padding: 15px; border-radius: 10px 10px 0 0; font-weight: bold; text-transform: uppercase; font-family: sans-serif;">
+            🔥 Tin Nổi Bật
+        </div>
+        <div style="background: white; padding: 20px; border-radius: 0 0 10px 10px; border: 1px solid #eee; box-shadow: 0 4px 15px rgba(0,0,0,0.05); font-family: sans-serif;">
+            <ul style="list-style: none; padding: 0; margin: 0; line-height: 1.6;">
+                <li style="margin-bottom: 15px; border-bottom: 1px dashed #ccc; padding-bottom: 10px;">
+                    <a href="https://www.vff.org.vn/doi-tuyen-viet-nam-ket-thuc-hanh-trinh-tai-vong-loai-world-cup-2026-huong-den-muc-tieu-moi/" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">Đội tuyển Việt Nam chuẩn bị cho vòng loại World Cup 2026.</a>
+                </li>
+                <li style="margin-bottom: 15px; border-bottom: 1px dashed #ccc; padding-bottom: 10px;">
+                    <a href="https://znews.vn/futsal-viet-nam-va-thai-lan-vao-tu-ket-giai-chau-a-post1623960.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">Futsal Việt Nam và Thái Lan vào tứ kết giải châu Á</a>
+                </li>
+                <li style="margin-bottom: 15px;">
+                    <a href="https://znews.vn/xuan-son-lap-cu-dup-post1623959.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">Xuân Son lập cú đúp</a>
+                </li>
+            </ul>
+        </div>
+    </aside>
+
+    <main style="flex: 3; min-width: 350px;">
+        <section style="
+    max-width: 1100px; 
+    margin: 50px auto; 
+    padding: 20px; 
+    background: #fff; 
+    border-radius: 15px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    font-family: Arial, sans-serif;
+">
+    <div style="flex: 1; min-width: 300px;">
+        <img src="https://vcdn1-giaitri.vnecdn.net/2026/01/14/427c3fde-8048-44bb-8c10-8fc52b-8707-4524-1768388685.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=R0capVskyf-nFWBz77c04w" 
+             alt="Bóng đá Việt Nam" 
+             style="width: 100%; border-radius: 10px; border-left: 8px solid #da251d; box-shadow: 10px 10px 0px #ffcc00;">
+    </div>
+
+    <div style="flex: 1.5; min-width: 300px;">
+        <h2 style="
+            color: #da251d; 
+            text-transform: uppercase; 
+            font-size: 2rem; 
+            margin-bottom: 15px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        ">
+            Bóng đá: Niềm tự hào dân tộc
+        </h2>
+        <p style="line-height: 1.8; color: #444; font-size: 1.1rem; text-align: justify;">
+            Bóng đá không chỉ là một môn thể thao tại Việt Nam, mà còn là <strong>sợi dây kết nối hàng triệu trái tim</strong>. Từ những chiến tích vang dội tại Thường Châu tuyết trắng đến chức vô địch AFF Cup đầy cảm xúc, bóng đá Việt Nam đã khẳng định được vị thế mới trên bản đồ châu lục. 
+        </p>
+        
+        <div style="display: flex; gap: 20px; margin-top: 20px;">
+            <div style="text-align: center; flex: 1; background: #f9f9f9; padding: 10px; border-radius: 8px;">
+                <span style="display: block; font-size: 1.5rem; font-weight: bold; color: #da251d;">AFF Cup</span>
+                <small>2 Chức vô địch</small>
+            </div>
+            <div style="text-align: center; flex: 1; background: #f9f9f9; padding: 10px; border-radius: 8px;">
+                <span style="display: block; font-size: 1.5rem; font-weight: bold; color: #da251d;">World Cup</span>
+                <small>Góp mặt (Đội nữ)</small>
+            </div>
+        </div>
+    </div>
+</section>
+    </main>
+    <div style="
+    background-color:#ffffff;
+    padding:30px;
+    border-radius:10px;
+    font-family:Arial, sans-serif;
+    max-width:900px;
+    margin:auto;
+">
+
+    <h2 style="
+        color:#0b3c6f;
+        border-left:6px solid #d32f2f;
+        padding-left:12px;
+        font-size:28px;
+        margin-bottom:20px;
+    ">
+        Bóng Đá Việt Nam Hiện Nay
+    </h2>
+
+    <p style="
+        font-size:18px;
+        line-height:1.7;
+        color:#333333;
+        text-align:justify;
+    ">
+        Bóng đá từ lâu đã trở thành môn thể thao vua và là niềm tự hào lớn của người dân Việt Nam.
+        Trong giai đoạn hiện nay, bóng đá nước ta đang từng bước chuyển mình mạnh mẽ với mục tiêu
+        phát triển bền vững và vươn tầm khu vực.
+    </p>
+
+    <p style="
+        font-size:18px;
+        line-height:1.7;
+        color:#333333;
+        text-align:justify;
+        margin-top:15px;
+    ">
+        Đội tuyển quốc gia Việt Nam đang tích cực chuẩn bị lực lượng, kết hợp giữa các cầu thủ
+        giàu kinh nghiệm và thế hệ trẻ đầy tiềm năng, hướng tới các giải đấu lớn như vòng loại
+        World Cup 2026. Đây là giai đoạn quan trọng để xây dựng bản sắc và nâng cao chất lượng thi đấu.
+    </p>
+
+    <p style="
+        font-size:18px;
+        line-height:1.7;
+        color:#333333;
+        text-align:justify;
+        margin-top:15px;
+    ">
+        Dù phía trước vẫn còn nhiều thử thách, nhưng với sự đầu tư bài bản, tinh thần đoàn kết
+        và niềm tin từ người hâm mộ, bóng đá Việt Nam hứa hẹn sẽ tiếp tục gặt hái những thành công
+        mới, góp phần làm rạng danh thể thao nước nhà.
+    </p>
+
+    
+</div>
+
+
+</div>
+            <section style="
+    max-width: 1100px; 
+    margin: 50px auto; 
+    padding: 20px; 
+    background: #fff; 
+    border-radius: 15px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    font-family: Arial, sans-serif;
+">
+    
+</section>
+            <div class="sports-grid">
+                <a href="bongdanam.html" style="text-decoration: none; display: block; color: inherit;">
+                <div class="sport-card" style="position: relative; overflow: hidden; display: flex; align-items: center; min-height: 350px; border-radius: 15px; background: #000;">
+    
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        background-image: url('https://cdn.nhandan.vn/images/866344f237128d0a1e4da6918e32f0a74d514e28fa630fb7765c5f2d5e574a08f392076037b2c884fe8b28e1ddfa5bd782b2c84d401aba74d1c5ac03567ff43400218711ac56d0f81b97f7d024528b1c/3af3df4fbcafeb88d6aeb78b77e0d847-copy.jpg');
+        background-size: cover;
+        background-position: center;
+    "></div>
+
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 2;
+        background: linear-gradient(to right, rgba(0,0,0,0.85) 20%, rgba(0,0,0,0.4) 60%, rgba(0,0,0,0) 100%);
+    "></div>
+
+    <div class="sport-info" style="
+        position: relative;
+        z-index: 3;
+        width: 55%;
+        padding: 40px;
+        color: white; 
+    ">
+        <h3 style="font-size: 2.8rem; color: #ffeb3b; margin-bottom: 15px; text-transform: uppercase; font-weight: bold;">
+            Tìm Hiểu Thêm Về Bóng Đá Việt Nam
+        </h3>
+        <p style="font-size: 1.2rem; line-height: 1.6; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
+            Những "Chiến binh Sao Vàng" luôn ra sân với tinh thần quả cảm, gắn kết hàng triệu trái tim người hâm mộ khắp cả nước qua từng trận đấu kịch tính.
+        </p>
+    </div>
+</div>
+            </a>
+            </div>
+        </section>
+    
+
+
+
+       <div class="container">
+        
+        <section id="dienkinh">
+            <h2 class="section-title">Điền Kinh: Thử Thách Sức Bền</h2>
+            <div style="font-family: 'Arial', sans-serif; background-color: #f4f4f4; margin: 0; padding: 0; color: #333;">
+
+    <div style="background: linear-gradient(rgba(0, 48, 96, 0.7), rgba(0, 48, 96, 0.7)), url('https://images.hcmcpv.org.vn/res/news/2019/05/30-05-2019-dien-kinh-viet-nam-tu-tin-bao-ve-ngoi-so-1-dong-nam-a-893AF0C3.jpg') center/cover; height: 350px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white;">
+        <h1 style="font-size: 52px; color: #ffde00; margin: 0; text-transform: uppercase; letter-spacing: 2px; font-weight: bold;">ĐIỀN KINH VIỆT NAM</h1>
+        <p style="font-size: 18px; margin-top: 10px;">Hành trình chinh phục những đỉnh cao mới</p>
+    </div>
+
+    <div style="max-width: 1100px; margin: -50px auto 50px; position: relative; z-index: 10;">
+
+        <div style="display: flex; gap: 25px; align-items: flex-start;">
+            
+            <div style="flex: 1; min-width: 280px;">
+                <div style="background: #da251d; color: white; padding: 12px 15px; border-radius: 10px 10px 0 0; font-weight: bold; font-size: 14px; display: flex; align-items: center;">
+                    <span style="margin-right: 8px;">🔥</span> TIN NỔI BẬT
+                </div>
+                <div style="background: white; padding: 20px; border-radius: 0 0 10px 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                    <div style="border-bottom: 1px solid #eee; padding-bottom: 12px; margin-bottom: 12px;">
+                         <a href="https://nhandan.vn/lo-trinh-moi-cua-dien-kinh-post938480.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">Đội tuyển điền kinh Việt Nam chuẩn bị cho giải vô địch Châu Á 2026.</a>
+                    </div>
+                    <div style="border-bottom: 1px solid #eee; padding-bottom: 12px; margin-bottom: 12px;">
+                        <a href="https://thanhnien.vn/nguyen-thi-oanh-pha-sau-ky-luc-dien-kinh-quoc-gia-noi-dung-10000m-1851532958.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">Nguyễn Thị Oanh phá kỷ lục quốc gia nội dung chạy 10.000m nữ.</a>
+                        
+                    </div>
+                    <div style="">
+                        <a href="https://tuoitre.vn/dien-kinh-viet-nam-hut-ngoi-vo-dich-chau-a-noi-dung-tiep-suc-4x400m-nu-20250529200959917.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">Tổ chạy tiếp sức 4x400m nữ đạt chuẩn tham dự giải thế giới.</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="flex: 2.5; background: white; padding: 35px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); display: flex; gap: 30px; align-items: center;">
+                <div style="flex: 1;">
+                    <img src="https://image.thanhnien.vn/Uploaded/hoangquynh/2022_12_29/oanh-ngoc-duong-9384.jpg" alt="Vinh danh điền kinh" style="width: 100%; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div style="flex: 1.5;">
+                    <h2 style="color: #da251d; font-size: 26px; margin: 0 0 15px 0; text-transform: uppercase; font-weight: bold;">ĐIỀN KINH: NIỀM TỰ HÀO VIỆT</h2>
+                    <p style="line-height: 1.8; font-size: 14.5px; color: #555; margin-bottom: 25px;">
+                        Điền kinh được mệnh danh là "Nữ hoàng" của các môn thể thao. Với ý chí thép và sự kiên trì bền bỉ, các vận động viên Việt Nam đã khẳng định vị thế số 1 khu vực và vươn tầm châu lục với những tấm HCV ASIAD danh giá.
+                    </p>
+                    <div style="display: flex; gap: 15px;">
+                        <div style="flex: 1; background: #fafafa; border: 1px solid #f0f0f0; padding: 15px; border-radius: 8px; text-align: center;">
+                            <div style="font-weight: bold; color: #da251d; font-size: 18px;">SEA Games</div>
+                            <div style="font-size: 11px; color: #888; margin-top: 5px;">Thống trị 5 kỳ liên tiếp</div>
+                        </div>
+                        <div style="flex: 1; background: #fafafa; border: 1px solid #f0f0f0; padding: 15px; border-radius: 8px; text-align: center;">
+                            <div style="font-weight: bold; color: #da251d; font-size: 18px;">ASIAD</div>
+                            <div style="font-size: 11px; color: #888; margin-top: 5px;">HCV nội dung 400m rào</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); border-left: 5px solid #003060;">
+            <h3 style="color: #003060; font-size: 22px; margin: 0 0 20px 0; display: flex; align-items: center;">
+                <span style="border-left: 4px solid #da251d; height: 25px; margin-right: 15px;"></span>
+                Điền Kinh Việt Nam Hiện Nay
+            </h3>
+            <div style="color: #444; line-height: 1.9; font-size: 15px;">
+                <p style="margin-bottom: 15px;">
+                    Điền kinh từ lâu đã trở thành môn thể thao mũi nhọn và là niềm tự hào lớn của người dân Việt Nam. Trong giai đoạn hiện nay, điền kinh nước ta đang từng bước chuyển mình mạnh mẽ với mục tiêu phát triển bền vững và vươn tầm thế giới.
+                </p>
+                <p style="margin-bottom: 15px;">
+                    Đội tuyển quốc gia Việt Nam đang tích cực chuẩn bị lực lượng, kết hợp giữa các vận động viên giàu kinh nghiệm như Nguyễn Thị Oanh, Quách Thị Lan và thế hệ trẻ đầy tiềm năng. Đây là giai đoạn quan trọng để xây dựng bản sắc và nâng cao chất lượng thi đấu chuyên sâu.
+                </p>
+                <p style="margin: 0;">
+                    Dù phía trước vẫn còn nhiều thử thách, nhưng với sự đầu tư bài bản, tinh thần đoàn kết và niềm tin từ người hâm mộ, điền kinh Việt Nam hứa hẹn sẽ tiếp tục gặt hái những thành công mới, góp phần làm rạng danh nền thể thao nước nhà.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+            <div class="sports-grid">
+                <a href="dienkinh.html" style="text-decoration: none; display: block; color: inherit;">
+                <div class="sport-card" style="position: relative; overflow: hidden; display: flex; align-items: center; min-height: 350px; border-radius: 15px; background: #000;">
+    
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        background-image: url('https://vcdn1-ngoisao.vnecdn.net/2019/12/07/dienkinh1-1575727148-7769-1575727372.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uJkBVOwD-R_RNhk58iogWw');
+        background-size: cover;
+        background-position: center;
+    "></div>
+
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 2;
+        background: linear-gradient(to right, rgba(0,0,0,0.85) 20%, rgba(0,0,0,0.4) 60%, rgba(0,0,0,0) 100%);
+    "></div>
+
+    <div class="sport-info" style="
+        position: relative;
+        z-index: 3;
+        width: 55%;
+        padding: 40px;
+        color: white;
+    ">
+        <h3 style="font-size: 2.8rem; color: #ffeb3b; margin-bottom: 15px; text-transform: uppercase; font-weight: bold;">
+            Tìm Hiểu Thêm Về Điền Kinh Việt Nam
+        </h3>
+        <p style="font-size: 1.2rem; line-height: 1.6; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
+            “Điền kinh Việt Nam là hành trình bền bỉ chinh phục giới hạn, nơi mỗi bước chạy đều được đổi bằng mồ hôi, ý chí và khát vọng vươn xa.”
+        </p>
+    </div>
+</div>
+            </a>
+                
+            </div>
+        </section>
+        <div class="container">
+        
+        <section id="boiloi">
+            <h2 class="section-title">Bơi Lội: Kình Ngư Đất Việt</h2>
+            <div style="font-family: 'Arial', sans-serif; background-color: #f4f4f4; margin: 0; padding: 0; color: #333;">
+
+    <div style="background: linear-gradient(rgba(0, 48, 96, 0.7), rgba(0, 48, 96, 0.7)), url('https://cdn2.tuoitre.vn/zoom/480_300/471584752817336320/2023/7/30/tran-hung-nguyen-1690690302483758553737-49-0-1299-2000-crop-1690690308916574326618.jpg') center/cover; height: 350px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white;">
+        <h1 style="font-size: 52px; color: #ffde00; margin: 0; text-transform: uppercase; letter-spacing: 2px; font-weight: bold;">BƠI LỘI VIỆT NAM</h1>
+        <p style="font-size: 18px; margin-top: 10px;">Sức mạnh chinh phục đường đua xanh</p>
+    </div>
+
+    <div style="max-width: 1100px; margin: -50px auto 50px; position: relative; z-index: 10;">
+
+        <div style="display: flex; gap: 25px; align-items: flex-start;">
+            
+            <div style="flex: 1; min-width: 280px;">
+                <div style="background: #0056b3; color: white; padding: 12px 15px; border-radius: 10px 10px 0 0; font-weight: bold; font-size: 14px; display: flex; align-items: center;">
+                    <span style="margin-right: 8px;">🔥</span> TIN NỔI BẬT
+                </div>
+                <div style="background: white; padding: 20px; border-radius: 0 0 10px 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                    <div style="border-bottom: 1px solid #eee; padding-bottom: 12px; margin-bottom: 12px;">
+                        <a href="https://vnexpress.net/kinh-ngu-huy-hoang-pha-hai-ky-luc-quoc-gia-4406022.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">Kình ngư Nguyễn Huy Hoàng phá kỷ lục quốc gia môn bơi 1500m tự do.</a>
+                    </div>
+                    <div style="border-bottom: 1px solid #eee; padding-bottom: 12px; margin-bottom: 12px;">
+                        <a href="https://hanoimoi.vn/boi-viet-nam-ky-vong-the-he-moi-vuon-tam-chau-luc-728420.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">Bơi Việt Nam: Kỳ vọng thế hệ mới vươn tầm châu lục</a>
+                        
+                    </div>
+                    <div style="">
+                        <a href="https://baotintuc.vn/chuyen-the-thao/kinh-ngu-nguyen-kha-nhi-tai-nang-tre-cua-boi-loi-tp-ho-chi-minh-20260127154949698.html" style="text-decoration: none; color: #333; font-weight: bold; font-size: 0.95rem;">Phát hiện nhiều tài năng trẻ triển vọng tại Giải bơi vô địch quốc gia năm nay.</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="flex: 2.5; background: white; padding: 35px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); display: flex; gap: 30px; align-items: center;">
+                <div style="flex: 1;">
+                    <img src="https://kenh14cdn.com/zoom/594_371/203336854389633024/2023/6/4/photo1685882943979-16858829442221819052504.jpg" alt="Vinh danh bơi lội" style="width: 100%; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div style="flex: 1.5;">
+                    <h2 style="color: #0056b3; font-size: 26px; margin: 0 0 15px 0; text-transform: uppercase; font-weight: bold;">BƠI LỘI: VƯƠN TẦM CHÂU LỤC</h2>
+                    <p style="line-height: 1.8; font-size: 14.5px; color: #555; margin-bottom: 25px;">
+                        Bơi lội Việt Nam đã có những bước tiến thần tốc trên đường đua xanh quốc tế. Với sự bền bỉ của những "kình ngư" hàng đầu, chúng ta không chỉ thống trị khu vực SEA Games mà còn ghi dấu ấn đậm nét với những tấm huy chương danh giá tại đấu trường Châu lục.
+                    </p>
+                    <div style="display: flex; gap: 15px;">
+                        <div style="flex: 1; background: #f0f7ff; border: 1px solid #e0efff; padding: 15px; border-radius: 8px; text-align: center;">
+                            <div style="font-weight: bold; color: #0056b3; font-size: 18px;">SEA Games</div>
+                            <div style="font-size: 11px; color: #666; margin-top: 5px;">Thống trị các cự ly dài</div>
+                        </div>
+                        <div style="flex: 1; background: #f0f7ff; border: 1px solid #e0efff; padding: 15px; border-radius: 8px; text-align: center;">
+                            <div style="font-weight: bold; color: #0056b3; font-size: 18px;">Olympic</div>
+                            <div style="font-size: 11px; color: #666; margin-top: 5px;">Đạt chuẩn A quốc tế</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); border-left: 5px solid #0056b3;">
+            <h3 style="color: #003060; font-size: 22px; margin: 0 0 20px 0; display: flex; align-items: center;">
+                <span style="border-left: 4px solid #da251d; height: 25px; margin-right: 15px;"></span>
+                Bơi Lội Việt Nam Hiện Nay
+            </h3>
+            <div style="color: #444; line-height: 1.9; font-size: 15px;">
+                <p style="margin-bottom: 15px;">
+                    Bơi lội từ lâu đã trở thành môn thể thao trọng điểm và là niềm tự hào của thể thao nước nhà. Với sự đầu tư bài bản về cơ sở hạ tầng huấn luyện, Bơi lội Việt Nam đang sở hữu một dàn vận động viên tài năng, sẵn sàng đương đầu với những thử thách lớn hơn trên thế giới.
+                </p>
+                <p style="margin-bottom: 15px;">
+                    Hiện nay, các kình ngư như Nguyễn Huy Hoàng, Trần Hưng Nguyên cùng các thế hệ trẻ đang được tạo điều kiện tập huấn tại các cường quốc bơi lội như Hungary hay Mỹ. Điều này giúp nâng cao kỹ thuật, thể lực và tâm lý thi đấu để chinh phục các mục tiêu cao hơn tại ASIAD và Olympic.
+                </p>
+                <p style="margin: 0;">
+                    Dù cạnh tranh quốc tế vô cùng khắc nghiệt, nhưng với tinh thần không bỏ cuộc và khát vọng vươn xa, bơi lội Việt Nam tự tin sẽ tiếp tục tạo nên những kỳ tích mới, mang vinh quang về cho Tổ quốc trong những năm tới.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+            <div class="sports-grid">
+                <a href="boiloi.html" style="text-decoration: none; display: block; color: inherit;">
+                <div class="sport-card" style="position: relative; overflow: hidden; display: flex; align-items: center; min-height: 350px; border-radius: 15px; background: #000;">
+    
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        background-image: url('https://phunuvietnam.mediacdn.vn/179072216278405120/2024/7/20/vdv-vo-thi-my-tien-2-17214752184351056798660.jpg');
+        background-size: cover;
+        background-position: center;
+    "></div>
+
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 2;
+        background: linear-gradient(to right, rgba(0,0,0,0.85) 20%, rgba(0,0,0,0.4) 60%, rgba(0,0,0,0) 100%);
+    "></div>
+
+    <div class="sport-info" style="
+        position: relative;
+        z-index: 3;
+        width: 55%;
+        padding: 40px;
+        color: white; 
+    ">
+        <h3 style="font-size: 2.8rem; color: #ffeb3b; margin-bottom: 15px; text-transform: uppercase; font-weight: bold;">
+            Tìm Hiểu Thêm Về Nền Bơi Lội Nước Nhà
+        </h3>
+        <p style="font-size: 1.2rem; line-height: 1.6; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
+            “Bơi lội Việt Nam là hành trình vươn mình trong làn nước, nơi ý chí và kỷ luật tạo nên những cú bứt phá thầm lặng.”
+        </p>
+    </div>
+</div>
+            </a>
+            </div>
+        </section>
+
+
+        <section id="vinhdanh" class="hall-of-fame">
+            <a href="vinhdanh.html" style="text-decoration: none; display: block; color: inherit;">
+            <div class="sport-card" style="position: relative; overflow: hidden; display: flex; align-items: center; min-height: 350px; border-radius: 15px; background: #000;">
+    
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        background-image: url('https://daknong.1cdn.vn/2024/03/26/cdn.sforum.vn-sforum-wp-content-uploads-2023-03-_27-3-la-ngay-gi-thumb.jpg');
+        background-size: cover;
+        background-position: center;
+    "></div>
+
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 2;
+        background: linear-gradient(to right, rgba(0,0,0,0.85) 20%, rgba(0,0,0,0.4) 60%, rgba(0,0,0,0) 100%);
+    "></div>
+
+    <div class="sport-info" style="
+        position: relative;
+        z-index: 3;
+        width: 55%;
+        padding: 40px;
+        color: white; 
+    ">
+        <h3 style="font-size: 2.8rem; color: #ffeb3b; margin-bottom: 15px; text-transform: uppercase; font-weight: bold;">
+            Một Số Thành Tích Đáng Chú Ý
+        </h3>
+        <p style="font-size: 1.2rem; line-height: 1.6; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
+           “Thể thao Việt Nam ghi dấu ấn bằng những thành tích đáng tự hào, phản ánh ý chí, bản lĩnh và khát vọng vươn ra đấu trường khu vực và quốc tế.”
+        </p>
+    </div>
+</div>
+</a>
+
+    <footer style="
+    background-color: #1a1a1a; 
+    color: #ffffff; 
+    padding: 40px 20px; 
+    font-family: Arial, sans-serif; 
+    margin-top: 50px; 
+    border-top: 5px solid #da251d;
+">
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+        
+        <div style="flex: 1; min-width: 250px;">
+            <h3 style="color: #ffeb3b; text-transform: uppercase; margin-bottom: 15px;">Báo Tường Điện Tử</h3>
+            <p style="font-size: 14px; line-height: 1.6; color: #ccc;">
+                Sản phẩm được thực hiện bởi Dung và Dương nhằm chào mừng ngày thành lập Đoàn 26/3. Nơi lưu giữ những khoảnh khắc và niềm tự hào thể thao Việt Nam.
+            </p>
+        </div>
+
+        <div style="flex: 1; min-width: 150px;">
+            <h3 style="color: #ffeb3b; text-transform: uppercase; margin-bottom: 15px;">Chuyên mục</h3>
+            <ul style="list-style: none; padding: 0; font-size: 14px; line-height: 2;">
+                <li><a href="#" style="color: #ccc; text-decoration: none;">Bóng Đá </a></li>
+                <li><a href="#" style="color: #ccc; text-decoration: none;">Điền Kinh</a></li>
+                <li><a href="#" style="color: #ccc; text-decoration: none;">Bơi Lội</a></li>
+                <li><a href="#" style="color: #ccc; text-decoration: none;">Thành Tích</a></li>
+            </ul>
+        </div>
+
+        <div style="flex: 1; min-width: 200px;">
+            <h3 style="color: #ffeb3b; text-transform: uppercase; margin-bottom: 15px;">Liên hệ</h3>
+            <p style="font-size: 14px; color: #ccc; margin-bottom: 10px;">📍 Trường THPT Vinh Xuân</p>
+            <p style="font-size: 14px; color: #ccc; margin-bottom: 10px;">📧 duongbach051@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div style="
+        text-align: center; 
+        margin-top: 40px; 
+        padding-top: 20px; 
+        border-top: 1px solid #333; 
+        font-size: 12px; 
+        color: #777;
+    ">
+        &copy; 2026 Bản quyền thuộc về Nhóm của Dung và Dương. Thiết kế với ❤️ dành cho thể thao Việt Nam.
+    </div>
+</footer>
+</body>
+</html>
